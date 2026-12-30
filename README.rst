@@ -1,5 +1,5 @@
-.. image:: https://cd.roundtable.lsst.codes/api/badge?name=roundtable
-   :target: https://cd.roundtable.lsst.codes
+The original Roundtable cluster is now retired as of 2026-12-24. Roundtable lives on as Phalanx clusters `roundtable.lsst.cloud <https://phalanx.lsst.io/environments/roundtable-prod/index.html>`__ and `roundtable-dev.lsst.cloud <https://phalanx.lsst.io/environments/roundtable-dev/index.html>`__, managed with `Phalanx <https://phalanx.lsst.io>`__.
+
 .. image:: https://img.shields.io/badge/roundtable-lsst.io-brightgreen.svg
    :target: https://roundtable.lsst.io
 
